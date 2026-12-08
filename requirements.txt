@@ -1,0 +1,10 @@
+# make_vectors.py (offline)
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.1
+torch==2.15.0        # CPU build is enough
+# rebuilding external.parquet only (fetch_edgar.py, build_external.py)
+requests
+beautifulsoup4
+lxml
+sentence-transformers
